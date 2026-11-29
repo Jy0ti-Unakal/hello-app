@@ -1,4 +1,4 @@
-const VERSION = 'v1';
+const VERSION = 'v2';
 const http = require('http');
 
 http.createServer((req, res) => {
